@@ -1,0 +1,22 @@
+name: mel-dna-repair
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - jupyterlab
+  - ipykernel
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - matplotlib
+  - seaborn
+  - pyarrow
+  - openpyxl
+  - tqdm
+  - pyyaml
+  - pip:
+      - ruff
+      - pytest

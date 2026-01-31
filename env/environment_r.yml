@@ -1,0 +1,9 @@
+name: mel-dna-repair-r
+channels:
+  - conda-forge
+dependencies:
+  - r-base=4.3
+  - r-dplyr
+  - r-readr
+  - r-tidyr
+  - r-stringr
